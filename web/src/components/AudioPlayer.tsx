@@ -4,8 +4,8 @@ const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080';
 
 interface AudioPlayerProps {
   sassanhaId: number;
-  audioUrl?: string;
-  transricaoFonetica?: string;
+  audioUrl?: string | null;
+  transricaoFonetica?: string | null;
   onUpdate?: (audioUrl: string, transricaoFonetica: string) => void;
 }
 

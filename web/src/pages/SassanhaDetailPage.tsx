@@ -256,7 +256,7 @@ export default function SassanhaDetailPage() {
                 sassanhaId={sassanha.id}
                 audioUrl={sassanha.audioUrl}
                 transricaoFonetica={sassanha.transricaoFonetica}
-                onUpdate={(audioUrl, transricaoFonetica) => {
+                onUpdate={() => {
                   // Atualizar sassanha localmente
                   window.location.reload();
                 }}

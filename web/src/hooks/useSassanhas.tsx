@@ -9,6 +9,8 @@ export interface Sassanha {
   createdAt: string;
   updatedAt: string;
   plantaIds?: number[];
+  audioUrl?: string | null;
+  transricaoFonetica?: string | null;
 }
 
 export function useSassanhas() {

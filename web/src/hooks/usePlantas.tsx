@@ -80,7 +80,12 @@ export function usePlanta(id: string | undefined) {
   return { planta, loading, error };
 }
 
-export async function criarPlanta(dados: { nome: string; conteudo: string }) {
+export async function criarPlanta(dados: {
+  nome: string;
+  conteudo: string;
+  categoria?: string;
+  tags?: string;
+}) {
   const errors: { nome?: string; conteudo?: string } = {};
 
   if (!dados.nome || dados.nome.trim().length === 0) {
@@ -110,6 +115,8 @@ export async function criarPlanta(dados: { nome: string; conteudo: string }) {
     body: JSON.stringify({
       nome: dados.nome.trim(),
       conteudo: dados.conteudo.trim(),
+      categoria: dados.categoria || null,
+      tags: dados.tags?.trim() || null,
     }),
   });
 
