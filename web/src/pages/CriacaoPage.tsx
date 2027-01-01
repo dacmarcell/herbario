@@ -202,7 +202,7 @@ export default function CriacaoPage() {
       .replace(/^#{5}\s+(.+)$/gm, "<h5>$1</h5>")
       .replace(/^#{4}\s+(.+)$/gm, "<h4>$1</h4>")
       .replace(/^#{3}\s+(.+)$/gm, "<h3>$1</h3>")
-      .replace(/^#{2}\s+(.+)$/gm, "<h2>$2</h2>")
+      .replace(/^#{2}\s+(.+)$/gm, "<h2>$1</h2>")
       .replace(/^#{1}\s+(.+)$/gm, "<h1>$1</h1>")
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/\*(.+?)\*/g, "<em>$1</em>")
